@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的简单网站</title>
+  <meta name="description" content="一个简洁现代的个人主页示例" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">MySite</div>
+      <nav class="nav">
+        <a href="#hero">首页</a>
+        <a href="#about">关于我</a>
+        <a href="#services">服务</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="切换导航">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>欢迎来到我的网站</h1>
+          <p>这是一个使用纯 HTML、CSS 和 JavaScript 构建的简单示例页面，适合作为个人主页或小型项目的起点。</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn primary">了解更多</a>
+            <a href="#contact" class="btn outline">联系我</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>快速开始</h2>
+          <ul>
+            <li>修改文案，替换成你的内容</li>
+            <li>在 `styles.css` 中调整配色和样式</li>
+            <li>在 `script.js` 中添加交互逻辑</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">关于我</h2>
+        <p class="section-subtitle">简单介绍一下你自己或你的团队。</p>
+        <div class="grid two-cols">
+          <div>
+            <p>
+              这里可以放一段自我介绍，例如你的背景、擅长领域和兴趣爱好。你也可以将本页面改造成公司介绍、产品展示或作品集。
+            </p>
+            <p>
+              所有内容都是静态的，不依赖任何框架和构建工具，非常适合作为一个轻量的起点。
+            </p>
+          </div>
+          <div class="card-list">
+            <div class="card">
+              <h3>技能标签</h3>
+              <p>用几句话列出你的技术栈、服务内容或产品特点。</p>
+            </div>
+            <div class="card">
+              <h3>目标愿景</h3>
+              <p>描述你希望通过这个网站达成的目标，比如展示作品、获取客户等。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">我能提供什么</h2>
+        <p class="section-subtitle">这里可以展示你的服务、产品或项目模块。</p>
+        <div class="grid three-cols">
+          <div class="card">
+            <h3>模块一</h3>
+            <p>简短描述，例如“网站开发”、“UI 设计”或“技术咨询”。</p>
+          </div>
+          <div class="card">
+            <h3>模块二</h3>
+            <p>你可以根据自己的情况修改标题和内容。</p>
+          </div>
+          <div class="card">
+            <h3>模块三</h3>
+            <p>也可以用来展示你的代表作品或成功案例。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">联系我</h2>
+        <p class="section-subtitle">填写下面的表单，模拟发送留言（示例表单，不会真正发送）。</p>
+        <div class="grid two-cols">
+          <form class="contact-form" id="contactForm">
+            <label>
+              姓名
+              <input type="text" name="name" placeholder="请输入你的名字" required />
+            </label>
+            <label>
+              邮箱
+              <input type="email" name="email" placeholder="name@example.com" required />
+            </label>
+            <label>
+              留言
+              <textarea name="message" rows="4" placeholder="想对我说些什么？" required></textarea>
+            </label>
+            <button type="submit" class="btn primary full-width">发送留言</button>
+            <p class="form-tip">提示：本示例只在本地打印表单内容，不会真正发送。</p>
+          </form>
+          <div>
+            <div class="info-block">
+              <h3>其他联系方式</h3>
+              <p>你可以在这里放微信、QQ、邮箱或社交媒体链接。</p>
+              <ul class="info-list">
+                <li>邮箱：yourname@example.com</li>
+                <li>GitHub：your-github</li>
+                <li>微博 / 小红书：your-handle</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> 我的简单网站</span>
+      <span class="footer-links">
+        <a href="#hero">回到顶部</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
